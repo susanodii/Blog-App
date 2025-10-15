@@ -1,73 +1,55 @@
-# React + TypeScript + Vite
+#  React Blog Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A modern, responsive blog application built with React, TypeScript, Tailwind CSS, and MUI. Features a clean news-style layout with post listings, detailed views, and interactive components.
+## Features
+### Core Features
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Post Listing: Clean news-style layout with post titles, excerpts, and metadata
 
-## Expanding the ESLint configuration
+* Post Details: Full post view with author information and related stories
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* Search Functionality: Real-time filtering of posts by title
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+* Responsive Design: Mobile-first approach that works on all devices
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* Loading States: Elegant loading spinners and skeleton screens
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* Error Handling: Comprehensive error states with retry functionality
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+###  Advanced Features
+
+* Top Stories Slider: Interactive carousel showcasing featured posts
+
+* Author Information: Fetches and displays user data from JSONPlaceholder API
+
+* Type Safety: Full TypeScript implementation with proper interfaces
+
+* Smooth Animations: CSS transitions and hover effects
+
+* Clean Architecture: Separated concerns with services, types, and components
+
+## Tech Stack
+* Frontend: React 19, TypeScript, Tailwind CSS
+
+* Routing: React Router DOM
+
+* API: JSONPlaceholder REST API
+
+* Build Tool: Vite (recommended)
+
+ * Styling: Tailwind CSS with custom components
+
+ ##  API Integration
+ The app integrates with JSONPlaceholder API
+
+
+
+
+
+
+   
